@@ -7,14 +7,19 @@
         {
             "number": 1,
             "pinNumber": "1",
-            "name": "Signal",
+            "name": "PAD",
             "description": "RF feed"
+        },
+        {
+            "number": 2,
+            "pinNumber": "2",
+            "name": "Con"
         }
     ],
     "mainProperties": [
         {
             "key": "Тип",
-            "value": "PCB"
+            "value": "RST_N"
         }
     ],
     "extraProperties": [
