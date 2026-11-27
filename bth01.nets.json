@@ -49,7 +49,8 @@
                     "refDes": "C18",
                     "pinNumber": "1"
                 }
-            ]
+            ],
+            "labelMode": true
         },
         {
             "name": "RF2con",

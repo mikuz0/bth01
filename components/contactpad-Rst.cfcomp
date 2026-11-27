@@ -8,7 +8,7 @@
             "number": 1,
             "pinNumber": "1",
             "name": "PAD",
-            "description": "RF feed"
+            "description": "RST"
         },
         {
             "number": 2,
