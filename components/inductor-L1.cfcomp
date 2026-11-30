@@ -1,5 +1,6 @@
 {
     "id": "0cef77bb-9cf9-4236-939f-764c3be98172",
+      "class":  "Inductor",
     "name": "Inductor",
     "description": "L1",
     "refPrefix": "L",
