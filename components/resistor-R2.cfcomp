@@ -3,6 +3,7 @@
     "name": "Resistor",
     "description": "R2",
     "refPrefix": "R",
+    "refDes": "R2",
     "ports": [
         {
             "number": 1,
@@ -19,35 +20,126 @@
     ],
     "mainProperties": [
         {
-            "key": "Номинал",
-            "value": "10",
-            "unit": "кОм"
+            "key": "type",
+            "description": "Тип резистора",
+            "value": "Проволочный выводной (Wirewound, Through Hole)"
         },
         {
-            "key": "Мощность",
-            "value": "0.1",
+            "key": "series",
+            "description": "Серия",
+            "value": "KNP (General Purpose)"
+        },
+        {
+            "key": "P_rated",
+            "description": "Номинальная мощность при 70°C",
+            "value": "0.25..7",
             "unit": "Вт"
         },
         {
-            "key": "Допуск",
-            "value": "±1",
+            "key": "tolerance",
+            "description": "Допуск сопротивления",
+            "value": "±1, ±2, ±5",
             "unit": "%"
         },
         {
-            "key": "Корпус",
-            "value": "0603"
+            "key": "R_range",
+            "description": "Диапазон сопротивлений",
+            "value": "0.1..6800",
+            "unit": "Ом"
+        },
+        {
+            "key": "TCR",
+            "description": "Температурный коэффициент сопротивления",
+            "value": "±300",
+            "unit": "ppm/°C"
+        },
+        {
+            "key": "T_A",
+            "description": "Диапазон рабочих температур",
+            "value": "-40..+200",
+            "unit": "°C"
         }
     ],
     "extraProperties": [
         {
-            "key": "Температурный диапазон",
-            "value": "-55..+125",
+            "key": "P_rated_40",
+            "description": "Мощность при 40°C",
+            "value": "1/4..7",
+            "unit": "Вт"
+        },
+        {
+            "key": "T_derating",
+            "description": "Начало снижения мощности (derating)",
+            "value": "70",
             "unit": "°C"
         },
         {
-            "key": "ТКР",
-            "value": "±100",
-            "unit": "ppm/°C"
+            "key": "V_isolation",
+            "description": "Испытательное напряжение изоляции",
+            "value": "200..400",
+            "unit": "В"
+        },
+        {
+            "key": "V_working",
+            "description": "Максимальное рабочее напряжение",
+            "value": "√(P × R)",
+            "unit": "В"
+        },
+        {
+            "key": "overload_test",
+            "description": "Кратковременная перегрузка (IEC 60115-1 4.13)",
+            "value": "10×Pном, 5 с, изменение ±2%+0.05 Ом"
+        },
+        {
+            "key": "insulation_resistance",
+            "description": "Сопротивление изоляции",
+            "value": ">100",
+            "unit": "МОм"
+        },
+        {
+            "key": "endurance_70C",
+            "description": "Долговечность при 70°C, 1000 ч",
+            "value": "±5%+0.05 Ом"
+        },
+        {
+            "key": "damp_heat",
+            "description": "Влажное тепло, 56 суток (40°C, 90–95% RH)",
+            "value": "±5%+0.05 Ом"
+        },
+        {
+            "key": "temp_cycling",
+            "description": "Циклы температуры -55/+155°C, 5 циклов",
+            "value": "±1%+0.05 Ом"
+        },
+        {
+            "key": "soldering_heat",
+            "description": "Стойкость к пайке (260°C, 10 с)",
+            "value": "±1%+0.05 Ом"
+        },
+        {
+            "key": "solderability",
+            "description": "Паяемость (245°C, 3 с)",
+            "value": "95% мин. покрытие"
+        },
+        {
+            "key": "accidental_overload",
+            "description": "Случайная перегрузка (4×RCWV, 1 мин)",
+            "value": "без воспламенения и дуги"
+        },
+        {
+            "key": "coating",
+            "description": "Покрытие негорючее",
+            "value": "UL-94 V-0 эквивалент"
+        },
+        {
+            "key": "compliance",
+            "description": "Соответствие директивам",
+            "value": "RoHS, Halogen Free"
+        },
+        {
+            "key": "mounting",
+            "description": "Тип монтажа",
+            "value": "PCB (выводной, THT)"
         }
     ]
 }

@@ -1,0 +1,34 @@
+rules/
+  common.json          — общие свойства (ВВФ и прочие), базовые умолчания
+  Resistor.json        — правило класса: отличия от общих + шаблон слотов
+  Capacitor.json
+
+  {
+  "schemaVersion": 1,
+  "properties": {
+    "T_A_min":    { "group": "vvf", "unit": "°C", "type": "number", "applicability": "applicable", "mandatory": false },
+    "T_A_max":    { "group": "vvf", "unit": "°C", "type": "number", "applicability": "applicable", "mandatory": true },
+    "T_j_min":    { "group": "vvf", "unit": "°C", "type": "number", "applicability": "applicable", "mandatory": false },
+    "T_j_max":    { "group": "vvf", "unit": "°C", "type": "number", "applicability": "applicable", "mandatory": false },
+    "T_stg_min":  { "group": "vvf", "unit": "°C", "type": "number", "applicability": "applicable", "mandatory": false },
+    "T_stg_max":  { "group": "vvf", "unit": "°C", "type": "number", "applicability": "applicable", "mandatory": true }
+  }
+}
+
+
+
+{
+  "schemaVersion": 1,
+  "class": "Resistor",
+  "refPrefix": "R",
+  "overrides": {
+    "T_j_min":   { "applicability": "not_applicable" },
+    "T_j_max":   { "applicability": "not_applicable" }
+  },
+  "slots": [
+    { "key": "Номинал",   "target": "main", "type": "value", "unit": "",   "mandatory": true,  "stage": 1 },
+    { "key": "Мощность",  "target": "main", "type": "value", "unit": "Вт", "mandatory": true,  "stage": 1 },
+    { "key": "Корпус",    "target": "main", "type": "value", "unit": "",   "mandatory": true,  "stage": 1 },
+    { "key": "Допуск",    "target": "extra", "type": "value", "unit": "%", "mandatory": false, "stage": 2 }
+  ]
+}

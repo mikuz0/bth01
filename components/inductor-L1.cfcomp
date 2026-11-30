@@ -3,6 +3,7 @@
     "name": "Inductor",
     "description": "L1",
     "refPrefix": "L",
+    "refDes": "L1",
     "ports": [
         {
             "number": 1,

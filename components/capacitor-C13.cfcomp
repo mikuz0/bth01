@@ -3,6 +3,7 @@
     "name": "Capacitor",
     "description": "C13",
     "refPrefix": "C",
+    "refDes": "C13",
     "ports": [
         {
             "number": 1,
@@ -20,15 +21,18 @@
     "mainProperties": [
         {
             "key": "Ёмкость",
+            "description": "Ёмкость",
             "value": "4.7",
             "unit": "мкФ"
         },
         {
             "key": "Корпус",
+            "description": "Корпус",
             "value": "0603"
         },
         {
             "key": "Напряжение",
+            "description": "Напряжение",
             "value": "10",
             "unit": "В"
         },

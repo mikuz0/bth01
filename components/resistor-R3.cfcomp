@@ -3,6 +3,7 @@
     "name": "Resistor",
     "description": "R3",
     "refPrefix": "R",
+    "refDes": "R3",
     "ports": [
         {
             "number": 1,

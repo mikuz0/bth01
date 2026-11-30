@@ -20,6 +20,10 @@
         {
             "key": "Тип",
             "value": "RST_N"
+        },
+        {
+            "key": "key2",
+            "description": "авп"
         }
     ],
     "extraProperties": [

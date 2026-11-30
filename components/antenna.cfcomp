@@ -3,6 +3,7 @@
     "name": "Antenna",
     "description": "PCB / chip BLE antenna, single RF terminal",
     "refPrefix": "E",
+    "refDes": "E1",
     "ports": [
         {
             "number": 1,
@@ -19,11 +20,13 @@
     ],
     "mainProperties": [
         {
-            "key": "Тип",
+            "key": "type",
+            "description": "Тип",
             "value": "PCB"
         },
         {
-            "key": "Частота",
+            "key": "F",
+            "description": "Частота",
             "value": "2400..2483.5",
             "unit": "МГц"
         }

@@ -3,6 +3,7 @@
     "name": "Capacitor",
     "description": "C1",
     "refPrefix": "C",
+    "refDes": "C1",
     "ports": [
         {
             "number": 1,
