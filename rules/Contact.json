@@ -4,10 +4,10 @@
   "displayName": "Контакт",
   "refPrefix": "XT",
 
-  "portsTemplate": [
-    { "name": "PAD", "description": "Контактная площадка" },
-    { "name": "Con", "description": "Соединение" }
-  ],
+  "portsGenerator": {
+    "baseName": "Pin",
+    "minCount": 2
+  },
 
   "mainProperties": [
     {

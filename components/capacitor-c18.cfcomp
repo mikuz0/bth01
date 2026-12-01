@@ -1,11 +1,12 @@
 {
     "id": "bc0bba66-1def-4f32-bf48-6628ccfd2851",
-     "class":  "Capacitor",
+    "class": "Capacitor",
     "name": "Capacitor",
     "description": "C18",
     "refPrefix": "C",
     "refDes": "C18",
- "ports": [
+    "kind": "base",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",
@@ -35,14 +36,12 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603",
-            "unit": ""
+            "value": "0603"
         },
         {
             "key": "dielectric",
             "description": "Тип диэлектрика",
-            "value": "X7R",
-            "unit": ""
+            "value": "X7R"
         }
     ],
     "extraProperties": [
