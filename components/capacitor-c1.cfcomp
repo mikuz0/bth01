@@ -1,5 +1,6 @@
 {
     "id": "c8f7a6b5-9cad-4ebf-ba4b-5c6d7e8f9aab",
+     "kind": "instance",
     "class":  "Capacitor",
     "name": "Capacitor",
     "description": "C1",

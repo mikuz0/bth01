@@ -1,11 +1,12 @@
 {
     "id": "80c49294-4bfe-40ec-a38e-812570d5d8ed",
-          "class":  "Capacitor",
+        kind: "base",
+        "class":  "Capacitor",
     "name": "Capacitor",
     "description": "C2",
     "refPrefix": "C",
     "refDes": "C2",
-  "ports": [
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",
@@ -29,20 +30,18 @@
         {
             "key": "voltage",
             "description": "Номинальное (предельное) напряжение",
-            "value": "10",
+            "value": "100",
             "unit": "В"
         },
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603",
-            "unit": ""
+            "value": "0603"
         },
         {
             "key": "dielectric",
             "description": "Тип диэлектрика",
-            "value": "X7R",
-            "unit": ""
+            "value": "X7R"
         }
     ],
     "extraProperties": [

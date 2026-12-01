@@ -1,11 +1,12 @@
 {
     "id": "a6d5e4f3-7a8b-4c9d-be2f-3a4b5c6d7e8f",
-    "class":  "Capacitor",
+    "class": "Capacitor",
     "name": "Capacitor",
     "description": "C12",
     "refPrefix": "C",
     "refDes": "C12",
- "ports": [
+    "kind": "base",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",
@@ -35,14 +36,12 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603",
-            "unit": ""
+            "value": "0603"
         },
         {
             "key": "dielectric",
             "description": "Тип диэлектрика",
-            "value": "X7R",
-            "unit": ""
+            "value": "X7R"
         }
     ],
     "extraProperties": [

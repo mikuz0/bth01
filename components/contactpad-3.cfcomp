@@ -1,14 +1,21 @@
 {
     "id": "8f6bd47a-9a66-4e76-8963-f93c956460f9",
+    "class": "Contact",
     "name": "ContactPad",
     "description": "TX1",
     "refPrefix": "XT",
+    "kind": "base",
     "ports": [
         {
             "number": 1,
             "pinNumber": "1",
-            "name": "Signal",
-            "description": "RF feed"
+            "name": "PAD",
+            "description": "RST"
+        },
+        {
+            "number": 2,
+            "pinNumber": "2",
+            "name": "Con"
         }
     ],
     "mainProperties": [
@@ -19,32 +26,12 @@
     ],
     "extraProperties": [
         {
-            "key": "T_A_min",
-            "value": "нет данных",
-            "unit": "°C"
-        },
-        {
-            "key": "T_A_max",
-            "value": "нет данных",
-            "unit": "°C"
-        },
-        {
             "key": "T_j_min",
             "value": "нет данных",
             "unit": "°C"
         },
         {
             "key": "T_j_max",
-            "value": "нет данных",
-            "unit": "°C"
-        },
-        {
-            "key": "T_stg_min",
-            "value": "нет данных",
-            "unit": "°C"
-        },
-        {
-            "key": "T_stg_max",
             "value": "нет данных",
             "unit": "°C"
         }

@@ -3,6 +3,7 @@
     "class":  "Capacitor",
     "name": "Capacitor",
     "description": "C7",
+          kind: "base",
     "refPrefix": "C",
     "refDes": "C7",
  "ports": [

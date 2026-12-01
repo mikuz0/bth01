@@ -1,5 +1,7 @@
 {
     "id": "eab9c8d7-becf-4ad1-9c6d-7e8f9a0b1bcd",
+    kind: "base",
+    "class":  "Antenna",
     "name": "Antenna",
     "description": "PCB / chip BLE antenna, single RF terminal",
     "refPrefix": "E",

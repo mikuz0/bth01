@@ -1,11 +1,12 @@
 {
     "id": "f9105677-56d2-48ca-b884-bb591a66b1bf",
-    "class":  "Capacitor",
+    "class": "Capacitor",
     "name": "Capacitor",
     "description": "C13",
     "refPrefix": "C",
     "refDes": "C13",
- "ports": [
+    "kind": "instance",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",
@@ -23,7 +24,7 @@
         {
             "key": "capacitance",
             "description": "Номинальная ёмкость (допускаются пФ, нФ — единица указывается в unit)",
-            "value": "4.7",
+            "value": "10",
             "unit": "мкФ"
         },
         {
@@ -35,14 +36,12 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603",
-            "unit": ""
+            "value": "0603"
         },
         {
             "key": "dielectric",
             "description": "Тип диэлектрика",
-            "value": "X7R",
-            "unit": ""
+            "value": "X7R"
         }
     ],
     "extraProperties": [

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "class": "Contact",
+  "displayName": "Контакт",
+  "refPrefix": "XT",
+
+  "portsTemplate": [
+    { "name": "PAD", "description": "Контактная площадка" },
+    { "name": "Con", "description": "Соединение" }
+  ],
+
+  "mainProperties": [
+    {
+      "key": "Тип",
+      "type": "string",
+      "unit": "",
+      "mandatory": true,
+      "description": "Тип контакта"
+    }
+  ],
+
+  "extraProperties": [],
+
+  "overrides": {
+    "T_j_min": { "applicability": "not_applicable" },
+    "T_j_max": { "applicability": "not_applicable" }
+  }
+}

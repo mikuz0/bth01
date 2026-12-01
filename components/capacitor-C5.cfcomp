@@ -1,10 +1,12 @@
 {
     "id": "2f01a16c-7d9d-4a35-aefd-a35759af652f",
+    "class": "Capacitor",
     "name": "Capacitor",
+          kind: "base",
     "description": "C5",
     "refPrefix": "C",
     "refDes": "C5",
-  "ports": [
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",
@@ -22,7 +24,7 @@
         {
             "key": "capacitance",
             "description": "Номинальная ёмкость (допускаются пФ, нФ — единица указывается в unit)",
-            "value": "4.7",
+            "value": "10",
             "unit": "мкФ"
         },
         {
@@ -34,14 +36,12 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603",
-            "unit": ""
+            "value": "0603"
         },
         {
             "key": "dielectric",
             "description": "Тип диэлектрика",
-            "value": "X7R",
-            "unit": ""
+            "value": "X7R"
         }
     ],
     "extraProperties": [
@@ -50,42 +50,6 @@
             "description": "Допуск ёмкости",
             "value": "±10",
             "unit": "%"
-        },
-        {
-            "key": "T_A_min",
-            "description": "Минимальная рабочая температура окружающей среды",
-            "value": "-55",
-            "unit": "°C"
-        },
-        {
-            "key": "T_A_max",
-            "description": "Максимальная рабочая температура окружающей среды",
-            "value": "+125",
-            "unit": "°C"
-        },
-        {
-            "key": "T_j_min",
-            "description": "Минимальная температура p-n перехода",
-            "value": "нет данных",
-            "unit": "°C"
-        },
-        {
-            "key": "T_j_max",
-            "description": "Максимальная температура p-n перехода",
-            "value": "нет данных",
-            "unit": "°C"
-        },
-        {
-            "key": "T_stg_min",
-            "description": "Минимальная температура хранения",
-            "value": "-55",
-            "unit": "°C"
-        },
-        {
-            "key": "T_stg_max",
-            "description": "Максимальная температура хранения",
-            "value": "+125",
-            "unit": "°C"
         }
     ]
 }

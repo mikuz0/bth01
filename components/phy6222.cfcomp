@@ -1,9 +1,11 @@
 {
     "id": "7f3a2b1c-4d5e-4f6a-8b9c-0d1e2f3a4b5c",
+    "class": "MCU",
     "name": "PHY6222",
     "description": "BLE 5.2 SoC, ARM Cortex-M0, QFN32",
-    "refPrefix": "U",
-    "refDes": "U1",
+    "refPrefix": "DD",
+    "refDes": "DD1",
+    "kind": "base",
     "ports": [
         {
             "number": 1,
@@ -206,80 +208,96 @@
     ],
     "mainProperties": [
         {
-            "key": "Ядро",
+            "key": "core",
+            "description": "Процессорное ядро",
             "value": "ARM Cortex-M0"
         },
         {
-            "key": "Частота",
+            "key": "frequency",
+            "description": "Тактовая частота",
             "value": "48",
             "unit": "МГц"
         },
         {
-            "key": "Flash",
+            "key": "flash_size",
+            "description": "Объём flash-памяти",
             "value": "256",
             "unit": "КБ"
         },
         {
-            "key": "RAM",
+            "key": "ram_size",
+            "description": "Объём ОЗУ",
             "value": "64",
             "unit": "КБ"
         },
         {
-            "key": "Версия BLE",
-            "value": "5.2"
-        },
-        {
-            "key": "Корпус",
+            "key": "package",
+            "description": "Типоразмер корпуса",
             "value": "QFN32"
         }
     ],
     "extraProperties": [
         {
-            "key": "Напряжение питания",
+            "key": "supply_voltage",
+            "description": "Диапазон напряжения питания, например \"1.7..3.6\"",
             "value": "1.7..3.6",
             "unit": "В"
         },
         {
-            "key": "Выходная мощность RF",
+            "key": "bleVersion",
+            "description": "Версия Bluetooth LE",
+            "value": "5.2"
+        },
+        {
+            "key": "rfOutputPower",
+            "description": "Максимальная выходная мощность передатчика",
             "value": "+4",
             "unit": "dBm"
         },
         {
-            "key": "Ток в режиме сна",
+            "key": "sleepCurrent",
+            "description": "Ток потребления в режиме сна",
             "value": "1.5",
             "unit": "мкА"
         },
         {
-            "key": "Производитель",
+            "key": "producer",
+            "description": "Производитель",
             "value": "Puya"
         },
         {
             "key": "T_A_min",
+            "description": "Минимальная рабочая температура окружающей среды",
             "value": "-40",
             "unit": "°C"
         },
         {
             "key": "T_A_max",
+            "description": "Максимальная рабочая температура окружающей среды",
             "value": "+85",
             "unit": "°C"
         },
         {
             "key": "T_j_min",
-            "value": "нет данных",
+            "description": "Минимальная температура p-n перехода",
+            "value": "0",
             "unit": "°C"
         },
         {
             "key": "T_j_max",
-            "value": "нет данных",
+            "description": "Максимальная температура p-n перехода",
+            "value": "10",
             "unit": "°C"
         },
         {
             "key": "T_stg_min",
+            "description": "Минимальная температура хранения",
             "value": "-55",
             "unit": "°C"
         },
         {
             "key": "T_stg_max",
+            "description": "Максимальная температура хранения",
             "value": "+125",
             "unit": "°C"
         }

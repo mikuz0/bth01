@@ -5,77 +5,86 @@
     "description": "R7",
     "refPrefix": "R",
     "refDes": "R7",
-   "ports": [
-        { "number": 1, "pinNumber": "1", "name": "Pin1", "description": "Terminal 1" },
-        { "number": 2, "pinNumber": "2", "name": "Pin2", "description": "Terminal 2" }
+  "ports": [
+        {
+            "number": 1,
+            "pinNumber": "1",
+            "name": "Pin1",
+            "description": "Terminal 1"
+        },
+        {
+            "number": 2,
+            "pinNumber": "2",
+            "name": "Pin2",
+            "description": "Terminal 2"
+        }
     ],
     "mainProperties": [
         {
             "key": "resistance",
             "description": "Номинальное сопротивление (допускаются кОм, МОм — единица указывается в unit)",
-            "value": "нет данных",
+            "value": "10",
             "unit": "Ом"
         },
         {
             "key": "power",
             "description": "Номинальная рассеиваемая мощность",
-            "value": "нет данных",
+            "value": "0.125",
             "unit": "Вт"
         },
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "нет данных",
-            "unit": ""
+            "value": "0805"
         }
     ],
     "extraProperties": [
         {
             "key": "tolerance",
             "description": "Допуск сопротивления",
-            "value": "нет данных",
+            "value": "±1",
             "unit": "%"
         },
         {
             "key": "TCR",
             "description": "Температурный коэффициент сопротивления",
-            "value": "нет данных",
+            "value": "100",
             "unit": "ppm/°C"
         },
         {
             "key": "T_A_min",
             "description": "Минимальная рабочая температура окружающей среды",
-            "value": "нет данных",
+            "value": "-55",
             "unit": "°C"
         },
         {
             "key": "T_A_max",
             "description": "Максимальная рабочая температура окружающей среды",
-            "value": "нет данных",
+            "value": "+125",
             "unit": "°C"
         },
         {
             "key": "T_j_min",
             "description": "Минимальная температура p-n перехода",
-            "value": "нет данных",
+            "value": "не применимо",
             "unit": "°C"
         },
         {
             "key": "T_j_max",
             "description": "Максимальная температура p-n перехода",
-            "value": "нет данных",
+            "value": "не применимо",
             "unit": "°C"
         },
         {
             "key": "T_stg_min",
             "description": "Минимальная температура хранения",
-            "value": "нет данных",
+            "value": "-55",
             "unit": "°C"
         },
         {
             "key": "T_stg_max",
             "description": "Максимальная температура хранения",
-            "value": "нет данных",
+            "value": "+125",
             "unit": "°C"
         }
     ]
