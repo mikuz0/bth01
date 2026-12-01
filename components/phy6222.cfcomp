@@ -3,8 +3,8 @@
     "class": "MCU",
     "name": "PHY6222",
     "description": "BLE 5.2 SoC, ARM Cortex-M0, QFN32",
-    "refPrefix": "DD",
-    "refDes": "DD1",
+    "refPrefix": "U",
+    "refDes": "U1",
     "kind": "base",
     "ports": [
         {

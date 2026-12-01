@@ -1,11 +1,12 @@
 {
     "id": "804a488d-3023-41a9-bdf2-675afe3d3764",
-        "class": "Resistor",
+    "class": "Resistor",
     "name": "Resistor",
     "description": "R4",
     "refPrefix": "R",
     "refDes": "R4",
-  "ports": [
+    "kind": "base",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",

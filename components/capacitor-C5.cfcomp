@@ -2,10 +2,10 @@
     "id": "2f01a16c-7d9d-4a35-aefd-a35759af652f",
     "class": "Capacitor",
     "name": "Capacitor",
-          kind: "base",
     "description": "C5",
     "refPrefix": "C",
     "refDes": "C5",
+    "kind": "base",
     "ports": [
         {
             "number": 1,
@@ -50,6 +50,42 @@
             "description": "Допуск ёмкости",
             "value": "±10",
             "unit": "%"
+        },
+        {
+            "key": "T_A_min",
+            "description": "Минимальная рабочая температура окружающей среды",
+            "value": "-55",
+            "unit": "°C"
+        },
+        {
+            "key": "T_A_max",
+            "description": "Максимальная рабочая температура окружающей среды",
+            "value": "+125",
+            "unit": "°C"
+        },
+        {
+            "key": "T_j_min",
+            "description": "Минимальная температура p-n перехода",
+            "value": "нет данных",
+            "unit": "°C"
+        },
+        {
+            "key": "T_j_max",
+            "description": "Максимальная температура p-n перехода",
+            "value": "нет данных",
+            "unit": "°C"
+        },
+        {
+            "key": "T_stg_min",
+            "description": "Минимальная температура хранения",
+            "value": "-55",
+            "unit": "°C"
+        },
+        {
+            "key": "T_stg_max",
+            "description": "Максимальная температура хранения",
+            "value": "+125",
+            "unit": "°C"
         }
     ]
 }

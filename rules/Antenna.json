@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "class": "Antenna",
+  "displayName": "Антенна",
+  "refPrefix": "E",
+
+  "portsTemplate": [
+    { "name": "Signal", "description": "RF feed" },
+    { "name": "GND", "description": "Contact GND" }
+  ],
+
+  "mainProperties": [
+    {
+      "key": "type",
+      "type": "enum",
+      "allowed": ["PCB", "Chip", "External", "Wire"],
+      "unit": "",
+      "mandatory": true,
+      "description": "Тип"
+    },
+    {
+      "key": "F",
+      "type": "range",
+      "unit": "МГц",
+      "mandatory": true,
+      "description": "Частота"
+    }
+  ],
+
+  "extraProperties": [],
+
+  "overrides": {
+    "T_j_min": { "applicability": "not_applicable" },
+    "T_j_max": { "applicability": "not_applicable" }
+  }
+}

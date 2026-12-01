@@ -1,12 +1,12 @@
 {
     "id": "fdca51f5-b417-4586-98cc-fcbff9960bd5",
-    "class":  "Capacitor",
+    "class": "Capacitor",
     "name": "Capacitor",
     "description": "C7",
-          kind: "base",
     "refPrefix": "C",
     "refDes": "C7",
- "ports": [
+    "kind": "base",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",
@@ -36,14 +36,12 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603",
-            "unit": ""
+            "value": "0603"
         },
         {
             "key": "dielectric",
             "description": "Тип диэлектрика",
-            "value": "X7R",
-            "unit": ""
+            "value": "X7R"
         }
     ],
     "extraProperties": [

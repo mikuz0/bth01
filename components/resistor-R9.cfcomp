@@ -1,11 +1,12 @@
 {
     "id": "7b04aa9e-fb15-4fde-a881-a3f1e4c1edb1",
-        "class": "Resistor",
+    "class": "Resistor",
     "name": "Resistor",
     "description": "R9",
     "refPrefix": "R",
     "refDes": "R9",
-  "ports": [
+    "kind": "base",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",

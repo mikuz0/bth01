@@ -1,11 +1,11 @@
 {
     "id": "80c49294-4bfe-40ec-a38e-812570d5d8ed",
-        kind: "base",
-        "class":  "Capacitor",
+    "class": "Capacitor",
     "name": "Capacitor",
     "description": "C2",
     "refPrefix": "C",
     "refDes": "C2",
+    "kind": "base",
     "ports": [
         {
             "number": 1,

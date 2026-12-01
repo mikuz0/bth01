@@ -5,7 +5,8 @@
     "description": "R10",
     "refPrefix": "R",
     "refDes": "R10",
- "ports": [
+    "kind": "instance",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",

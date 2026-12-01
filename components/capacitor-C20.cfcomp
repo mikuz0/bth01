@@ -1,11 +1,12 @@
 {
     "id": "877f9396-2a17-4264-9bed-0214343cf8c6",
-     "class":  "Capacitor",
+    "class": "Capacitor",
     "name": "Capacitor",
     "description": "C20",
     "refPrefix": "C",
     "refDes": "C20",
- "ports": [
+    "kind": "base",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",
@@ -35,14 +36,12 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603",
-            "unit": ""
+            "value": "0603"
         },
         {
             "key": "dielectric",
             "description": "Тип диэлектрика",
-            "value": "X7R",
-            "unit": ""
+            "value": "X7R"
         }
     ],
     "extraProperties": [

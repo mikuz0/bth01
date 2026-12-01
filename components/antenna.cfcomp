@@ -1,11 +1,11 @@
 {
     "id": "eab9c8d7-becf-4ad1-9c6d-7e8f9a0b1bcd",
-    kind: "base",
-    "class":  "Antenna",
+    "class": "Antenna",
     "name": "Antenna",
     "description": "PCB / chip BLE antenna, single RF terminal",
     "refPrefix": "E",
     "refDes": "E1",
+    "kind": "instance",
     "ports": [
         {
             "number": 1,
@@ -46,22 +46,22 @@
         },
         {
             "key": "T_j_min",
-            "value": "нет данных",
+            "value": "не применимо",
             "unit": "°C"
         },
         {
             "key": "T_j_max",
-            "value": "нет данных",
+            "value": "не применимо",
             "unit": "°C"
         },
         {
             "key": "T_stg_min",
-            "value": "нет данных",
+            "value": "-40",
             "unit": "°C"
         },
         {
             "key": "T_stg_max",
-            "value": "нет данных",
+            "value": "+85",
             "unit": "°C"
         }
     ]
