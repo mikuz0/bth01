@@ -1,11 +1,12 @@
 {
     "id": "9b5c4d3e-6f7a-4b8c-ad1e-2f3a4b5c6d7e",
-     "class":  "Capacitor",
+    "class": "Capacitor",
     "name": "Capacitor",
     "description": "C11",
     "refPrefix": "C",
     "refDes": "C11",
- "ports": [
+    "kind": "base",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",
@@ -35,14 +36,12 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603",
-            "unit": ""
+            "value": "0603"
         },
         {
             "key": "dielectric",
             "description": "Тип диэлектрика",
-            "value": "X7R",
-            "unit": ""
+            "value": "X7R"
         }
     ],
     "extraProperties": [

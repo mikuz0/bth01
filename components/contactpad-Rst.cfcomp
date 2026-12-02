@@ -4,6 +4,7 @@
     "name": "ContactPad",
     "description": "RST-N",
     "refPrefix": "XT",
+    "refDes": "XT7",
     "kind": "base",
     "ports": [
         {
