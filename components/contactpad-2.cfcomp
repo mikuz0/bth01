@@ -4,6 +4,7 @@
     "name": "ContactPad",
     "description": "RX2",
     "refPrefix": "XT",
+    "refDes": "XT6",
     "kind": "base",
     "ports": [
         {
@@ -21,7 +22,7 @@
     "mainProperties": [
         {
             "key": "Тип",
-            "value": "PCB"
+            "value": "RX2"
         }
     ],
     "extraProperties": [

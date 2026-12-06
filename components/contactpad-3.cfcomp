@@ -4,6 +4,7 @@
     "name": "ContactPad",
     "description": "TX1",
     "refPrefix": "XT",
+    "refDes": "XT1",
     "kind": "base",
     "ports": [
         {

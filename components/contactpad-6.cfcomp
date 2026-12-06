@@ -1,0 +1,40 @@
+{
+    "id": "14e78349-f05b-403e-b6ff-ea8d05e50cc4",
+    "class": "Contact",
+    "name": "ContactPad",
+    "description": "TM",
+    "refPrefix": "XT",
+    "refDes": "XT8",
+    "kind": "base",
+    "ports": [
+        {
+            "number": 1,
+            "pinNumber": "1",
+            "name": "PAD",
+            "description": "RST"
+        },
+        {
+            "number": 2,
+            "pinNumber": "2",
+            "name": "Con"
+        }
+    ],
+    "mainProperties": [
+        {
+            "key": "Тип",
+            "value": "TM"
+        }
+    ],
+    "extraProperties": [
+        {
+            "key": "T_j_min",
+            "value": "нет данных",
+            "unit": "°C"
+        },
+        {
+            "key": "T_j_max",
+            "value": "нет данных",
+            "unit": "°C"
+        }
+    ]
+}

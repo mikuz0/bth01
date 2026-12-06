@@ -4,6 +4,7 @@
     "name": "ContactPad",
     "description": "VBAT+",
     "refPrefix": "XT",
+    "refDes": "XT5",
     "kind": "base",
     "ports": [
         {
@@ -21,7 +22,7 @@
     "mainProperties": [
         {
             "key": "Тип",
-            "value": "PCB"
+            "value": "VBAT+"
         }
     ],
     "extraProperties": [

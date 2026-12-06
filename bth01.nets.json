@@ -187,6 +187,10 @@
                 {
                     "refDes": "U1",
                     "pinNumber": "16"
+                },
+                {
+                    "refDes": "X1",
+                    "pinNumber": "1"
                 }
             ]
         },
@@ -196,6 +200,19 @@
                 {
                     "refDes": "U1",
                     "pinNumber": "17"
+                },
+                {
+                    "refDes": "X1",
+                    "pinNumber": "3"
+                }
+            ]
+        },
+        {
+            "name": "TM",
+            "connections": [
+                {
+                    "refDes": "U1",
+                    "pinNumber": "7"
                 }
             ]
         }

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "class": "Crystal",
+  "displayName": "Кварцевый резонатор",
+  "refPrefix": "X",
+
+  "portsTemplate": [
+    { "number": 1, "name": "XC1", "description": "Crystal terminal 1" },
+    { "number": 2, "name": "GND", "description": "Ground" },
+    { "number": 3, "name": "XC2", "description": "Crystal terminal 2" },
+    { "number": 4, "name": "GND", "description": "Ground" }
+  ],
+
+  "mainProperties": [
+    {
+      "key": "Частота",
+      "type": "number",
+      "unit": "МГц",
+      "mandatory": true,
+      "description": "Номинальная частота"
+    },
+    {
+      "key": "Нагрузка",
+      "type": "number",
+      "unit": "пФ",
+      "mandatory": true,
+      "description": "Ёмкость нагрузки"
+    },
+    {
+      "key": "Точность",
+      "type": "number",
+      "unit": "ppm",
+      "mandatory": true,
+      "description": "Допуск по частоте"
+    },
+    {
+      "key": "package",
+      "type": "enum",
+      "allowed": ["3215", "3225", "5032", "7050", "HC-49", "Other"],
+      "unit": "",
+      "mandatory": false,
+      "description": "Тип корпуса"
+    }
+  ],
+
+  "extraProperties": [
+    { "key": "T_A_min",   "type": "number", "unit": "°C", "mandatory": false, "description": "Минимальная рабочая температура окружающей среды" },
+    { "key": "T_A_max",   "type": "number", "unit": "°C", "mandatory": false, "description": "Максимальная рабочая температура окружающей среды" },
+    { "key": "T_j_min",   "type": "number", "unit": "°C", "mandatory": false, "description": "Минимальная температура p-n перехода" },
+    { "key": "T_j_max",   "type": "number", "unit": "°C", "mandatory": false, "description": "Максимальная температура p-n перехода" },
+    { "key": "T_stg_min", "type": "number", "unit": "°C", "mandatory": false, "description": "Минимальная температура хранения" },
+    { "key": "T_stg_max", "type": "number", "unit": "°C", "mandatory": false, "description": "Максимальная температура хранения" }
+  ],
+
+  "overrides": {
+    "T_j_min": { "applicability": "applicable" },
+    "T_j_max": { "applicability": "applicable" }
+  }
+}
