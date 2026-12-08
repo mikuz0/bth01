@@ -36,7 +36,7 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603"
+            "value": "0402"
         },
         {
             "key": "dielectric",

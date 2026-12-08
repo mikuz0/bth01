@@ -15,7 +15,7 @@
             "componentSlug": "capacitor",
             "description": "C5",
             "comment": "capacitance: 10, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "21196f7d-8a83-4595-9360-97dab191f2c5",
@@ -24,7 +24,7 @@
             "componentSlug": "capacitor",
             "description": "C1",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "aaba2924-14e3-4096-bf76-6a748b435e8b",
@@ -33,7 +33,7 @@
             "componentSlug": "capacitor",
             "description": "C7",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "90c12aaa-a079-476a-a4f1-ba38b11df43c",
@@ -42,7 +42,7 @@
             "componentSlug": "capacitor",
             "description": "C4",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "df49ef4b-2547-41ab-95ac-c0dc12273c41",
@@ -51,7 +51,7 @@
             "componentSlug": "capacitor",
             "description": "C18",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "92809bef-28e3-412c-9a01-780601b7b92d",
@@ -60,7 +60,7 @@
             "componentSlug": "capacitor",
             "description": "C9",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "f87f0cde-3064-43eb-ba9b-f50b4e31b2ad",
@@ -69,7 +69,7 @@
             "componentSlug": "capacitor",
             "description": "C14",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "ac687ea0-85e4-4c09-8862-784560020791",
@@ -78,7 +78,7 @@
             "componentSlug": "capacitor",
             "description": "C15",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "5466829e-da0a-406c-9c97-d271a394d835",
@@ -87,7 +87,7 @@
             "componentSlug": "capacitor",
             "description": "C22",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "92b07556-512a-4adc-8f29-373ef83428af",
@@ -96,7 +96,7 @@
             "componentSlug": "capacitor",
             "description": "C20",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "4a42e609-d498-4483-be09-ec452fc8eb80",
@@ -105,7 +105,7 @@
             "componentSlug": "capacitor",
             "description": "C19",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "72301712-528a-4d94-802a-c3915508d339",
@@ -114,7 +114,7 @@
             "componentSlug": "capacitor",
             "description": "C10",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "1c0d86df-ff33-463f-ad22-8c3eb5a61403",
@@ -123,7 +123,7 @@
             "componentSlug": "capacitor",
             "description": "C2",
             "comment": "capacitance: 4.7, voltage: 100, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "4b21a51e-be58-4200-9e48-f4b651af3d0f",
@@ -132,7 +132,7 @@
             "componentSlug": "capacitor",
             "description": "C13",
             "comment": "capacitance: 10, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "014a04be-1109-441d-9cf5-b1b83dab4063",
@@ -141,7 +141,7 @@
             "componentSlug": "capacitor",
             "description": "C12",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "23615814-74f7-44aa-a342-62cf3d64bc77",
@@ -150,7 +150,7 @@
             "componentSlug": "capacitor",
             "description": "C11",
             "comment": "capacitance: 4.7, voltage: 10, package: 0603, dielectric: X7R",
-            "kicadFootprint": "JLCPCB:C_0603"
+            "kicadFootprint": "Capacitor_SMD:C_0603_1608Metric"
         },
         {
             "bomnetId": "74dd2b82-edb3-4e25-b723-097c7f962100",
@@ -247,7 +247,7 @@
             "componentSlug": "phy6222",
             "description": "BLE 5.2 SoC, ARM Cortex-M0, QFN32",
             "comment": "core: ARM Cortex-M0, frequency: 48, flash_size: 256, ram_size: 64, package: QFN32",
-            "kicadFootprint": "Espressif:QFN-32-1EP_4x4mm_P0.4mm_EP2.9x2.9mm"
+            "kicadFootprint": "Package_DFN_QFN:QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm"
         },
         {
             "bomnetId": "118be1b0-4085-4889-9f33-3ee635a5adb0",
@@ -256,7 +256,7 @@
             "componentSlug": "resistor",
             "description": "R3",
             "comment": "resistance: 10, power: 0.125, package: 0805",
-            "kicadFootprint": "JLCPCB:R_0603"
+            "kicadFootprint": "Resistor_SMD:R_0805_2012Metric"
         },
         {
             "bomnetId": "d6386c42-e796-4153-ba7a-53dee5df8861",
@@ -265,7 +265,7 @@
             "componentSlug": "resistor",
             "description": "R4",
             "comment": "resistance: 10, power: 0.125, package: 0805",
-            "kicadFootprint": "JLCPCB:R_0805"
+            "kicadFootprint": "Resistor_SMD:R_0805_2012Metric"
         },
         {
             "bomnetId": "68847438-8636-42ed-bfab-d45fc9685058",
@@ -274,7 +274,7 @@
             "componentSlug": "resistor",
             "description": "R5",
             "comment": "resistance: 10, power: 0.125, package: 0805",
-            "kicadFootprint": "JLCPCB:R_0805"
+            "kicadFootprint": "Resistor_SMD:R_0805_2012Metric"
         },
         {
             "bomnetId": "7acfd6ab-121a-4ff7-a572-f763313f96f8",
@@ -283,7 +283,7 @@
             "componentSlug": "resistor",
             "description": "R10",
             "comment": "resistance: 10, power: 0.125, package: 0805",
-            "kicadFootprint": "JLCPCB:R_0805"
+            "kicadFootprint": "Resistor_SMD:R_0805_2012Metric"
         },
         {
             "bomnetId": "4c265a46-7483-4195-b11f-50a2a799042f",
@@ -292,7 +292,7 @@
             "componentSlug": "resistor",
             "description": "R9",
             "comment": "resistance: 10, power: 0.125, package: 0805",
-            "kicadFootprint": "JLCPCB:R_0805"
+            "kicadFootprint": "Resistor_SMD:R_0805_2012Metric"
         },
         {
             "bomnetId": "b75d0de2-5e7b-440a-8564-10b7ab525016",
@@ -301,7 +301,7 @@
             "componentSlug": "resistor",
             "description": "R8",
             "comment": "resistance: 10, power: 0.125, package: 0805",
-            "kicadFootprint": "JLCPCB:R_0805"
+            "kicadFootprint": "Resistor_SMD:R_0805_2012Metric"
         },
         {
             "bomnetId": "bd6a5af2-c0ee-4676-a508-909f2aff00dd",
@@ -310,7 +310,7 @@
             "componentSlug": "resistor",
             "description": "R2",
             "comment": "resistance: 10, power: 0.125, package: 0805",
-            "kicadFootprint": "JLCPCB:R_0805"
+            "kicadFootprint": "Resistor_SMD:R_0805_2012Metric"
         },
         {
             "bomnetId": "b10c0a79-3fd5-461a-a830-9cc19aaf5533",
@@ -319,7 +319,7 @@
             "componentSlug": "resistor",
             "description": "R7",
             "comment": "resistance: 10, power: 0.125, package: 0805",
-            "kicadFootprint": "JLCPCB:R_0805"
+            "kicadFootprint": "Resistor_SMD:R_0805_2012Metric"
         },
         {
             "bomnetId": "1fdcd45a-76d6-4812-a093-2c64301f6baf",

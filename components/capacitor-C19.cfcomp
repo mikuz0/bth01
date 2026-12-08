@@ -1,11 +1,12 @@
 {
     "id": "5b4dcb5e-240b-4bd8-8b23-a749e2ec0fca",
-     "class":  "Capacitor",
+    "class": "Capacitor",
     "name": "Capacitor",
     "description": "C19",
     "refPrefix": "C",
     "refDes": "C19",
- "ports": [
+    "kind": "base",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",
@@ -35,14 +36,12 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603",
-            "unit": ""
+            "value": "0402"
         },
         {
             "key": "dielectric",
             "description": "Тип диэлектрика",
-            "value": "X7R",
-            "unit": ""
+            "value": "X7R"
         }
     ],
     "extraProperties": [

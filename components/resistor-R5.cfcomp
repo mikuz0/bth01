@@ -36,7 +36,7 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0805"
+            "value": "0402"
         }
     ],
     "extraProperties": [

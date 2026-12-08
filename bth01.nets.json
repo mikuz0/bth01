@@ -48,6 +48,10 @@
                 {
                     "refDes": "C18",
                     "pinNumber": "1"
+                },
+                {
+                    "refDes": "U1",
+                    "pinNumber": "33"
                 }
             ],
             "labelMode": true
@@ -213,6 +217,53 @@
                 {
                     "refDes": "U1",
                     "pinNumber": "7"
+                },
+                {
+                    "refDes": "XT8",
+                    "pinNumber": "2"
+                }
+            ]
+        },
+        {
+            "name": "RX1",
+            "connections": []
+        },
+        {
+            "name": "TX1",
+            "connections": [
+                {
+                    "refDes": "U1",
+                    "pinNumber": "8"
+                },
+                {
+                    "refDes": "XT1",
+                    "pinNumber": "2"
+                }
+            ]
+        },
+        {
+            "name": "TX2",
+            "connections": [
+                {
+                    "refDes": "U1",
+                    "pinNumber": "21"
+                },
+                {
+                    "refDes": "XT3",
+                    "pinNumber": "2"
+                }
+            ]
+        },
+        {
+            "name": "RX2",
+            "connections": [
+                {
+                    "refDes": "U1",
+                    "pinNumber": "20"
+                },
+                {
+                    "refDes": "XT6",
+                    "pinNumber": "2"
                 }
             ]
         }

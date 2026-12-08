@@ -22,7 +22,7 @@
     "mainProperties": [
         {
             "key": "Тип",
-            "value": "PCB"
+            "value": "TX1"
         }
     ],
     "extraProperties": [

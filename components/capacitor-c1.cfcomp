@@ -1,12 +1,12 @@
 {
     "id": "c8f7a6b5-9cad-4ebf-ba4b-5c6d7e8f9aab",
-     "kind": "instance",
-    "class":  "Capacitor",
+    "class": "Capacitor",
     "name": "Capacitor",
     "description": "C1",
     "refPrefix": "C",
     "refDes": "C1",
-  "ports": [
+    "kind": "instance",
+    "ports": [
         {
             "number": 1,
             "pinNumber": "1",
@@ -36,14 +36,12 @@
         {
             "key": "package",
             "description": "Типоразмер корпуса",
-            "value": "0603",
-            "unit": ""
+            "value": "0402"
         },
         {
             "key": "dielectric",
             "description": "Тип диэлектрика",
-            "value": "X7R",
-            "unit": ""
+            "value": "X7R"
         }
     ],
     "extraProperties": [

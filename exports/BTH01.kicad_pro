@@ -1,0 +1,55 @@
+{
+    "title": "BTH01",
+    "general": {
+        "legacy_gerbers": false
+    },
+    "board_types": [],
+    "design_settings": {
+        "defaults": {
+            "trace_width": "0.8",
+            "pcb_text_styles": {
+                "reference": {
+                    "layer": "F.SilkS",
+                    "size": {
+                        "w": "0.4",
+                        "h": "0.5"
+                    }
+                },
+                "value": {
+                    "layer": "F.Fab",
+                    "size": {
+                        "w": "0.4",
+                        "h": "0.5"
+                    }
+                }
+            }
+        },
+        "layers": [
+            {
+                "num": 0,
+                "type": "standard",
+                "name": "F.Cu"
+            },
+            {
+                "num": 31,
+                "type": "standard",
+                "name": "B.Cu"
+            }
+        ]
+    },
+    "net_class_settings": {
+        "classes": [
+            {
+                "name": "default",
+                "constraints": {
+                    "gap": {
+                        "min": "0.16"
+                    },
+                    "width": {
+                        "min": "0.2"
+                    }
+                }
+            }
+        ]
+    }
+}
